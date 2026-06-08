@@ -1,0 +1,7 @@
+{
+  "id": "imgedt",
+  "name": "Image Editor",
+  "modes": ["canvas"],
+  "icon": "/icon.svg",
+  "main": "index.html"
+}
